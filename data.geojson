@@ -4065,6 +4065,22 @@
         "@id": "node/14339521255",
         "@type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5579003,
+          45.5726583
+        ]
+      },
+      "properties": {
+        "amenity": "drinking_water",
+        "fountain": "bubbler",
+        "@id": "node/14482205525",
+        "@type": "node"
+      }
     }
   ]
 }
