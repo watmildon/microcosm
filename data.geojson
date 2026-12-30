@@ -4081,6 +4081,22 @@
         "@id": "node/14482205525",
         "@type": "node"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.5978237,
+          45.5076572
+        ]
+      },
+      "properties": {
+        "amenity": "drinking_water",
+        "dog": "yes",
+        "@id": "node/14533080176",
+        "@type": "node"
+      }
     }
   ]
 }
